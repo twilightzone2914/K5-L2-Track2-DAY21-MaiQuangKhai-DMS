@@ -42,10 +42,10 @@
       "exports": [
         "day21-g03-state-g03-c3.zip!annotations.xml"
       ],
-      "task_id": 38,
+      "task_id": 82,
       "segments": [
         [
-          38,
+          157,
           0,
           479
         ]
@@ -84,11 +84,11 @@
     },
     {
       "source": "day21-g03-landmark-g03-c3.zip!annotations.xml",
-      "task_id": 39,
+      "task_id": 83,
       "job_id": null,
       "segments": [
         [
-          39,
+          158,
           0,
           3
         ]
@@ -98,21 +98,21 @@
   ],
   "tool": "dms_lab 1.1.0",
   "guideline_version": "dms-lab-v1.1",
-  "config": "/mnt/samsung/Project/aithucchien/K5-L2-Track2-DAY21-MaiQuangKhai-DMS/config/lab.yaml",
+  "config": "D:\\AI_VinUni\\AI_Lab\\K5-L2-Track2-DAY21-MaiQuangKhai-DMS\\config\\lab.yaml",
   "schema_sha256": {
-    "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
-    "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
+    "taxonomy": "8479d7c145e683ff9c68848854a6c9dd02a03fb5d264261198bdc99b91d89ae4",
+    "skeleton": "30bd53afe26e0d5a561c78eadfc644ae2260d55d114206274db8500d66629d52"
   },
-  "manifest_dir": "/mnt/samsung/Project/aithucchien/K5-L2-Track2-DAY21-MaiQuangKhai-DMS/data/manifests",
+  "manifest_dir": "submission\\manifest",
   "manifest_sha256": {
     "clips.csv": "1cd8a9d3deb2aafb4f824fced733ccd016876136869fb5a1b53158a1823c6c28",
     "frame_map.csv": "371c364ac531ec5f0fb8021ae2a113b95c12b81e9efdcb9a66b065297bac98e0",
-    "assignments.csv": "5897a432ebb7329bbb74ede962db8fb7438db394aa95404c2988ba0aaf4617e5"
+    "assignments.csv": ""
   },
   "inputs": [
     {
       "source": "day21-g03-landmark-g03-c1.zip!annotations.xml",
-      "sha256": "60e924105b896e50d99af9a46803b7325ae754004668ee06c46ac2a9de910767",
+      "sha256": "e64dcac3faf9138ab3c0620f5a8848a9ec027d2ebcc4724b8e62316eb4f60df8",
       "kind": "images",
       "task_id": 81,
       "job_id": null,
@@ -136,9 +136,9 @@
     },
     {
       "source": "day21-g03-landmark-g03-c3.zip!annotations.xml",
-      "sha256": "fd25b5c4f04ca755d1fd620742fa1513b0159631e721508937af8d0c14d44060",
+      "sha256": "3193fbb6d132b75fe547f898fcb81b7cfd2bb9b51430fbeabd3555c9fba4a7d6",
       "kind": "images",
-      "task_id": 39,
+      "task_id": 83,
       "job_id": null,
       "task_name": "day21-g03-landmark-g03-c3",
       "frames": [
@@ -172,9 +172,9 @@
     },
     {
       "source": "day21-g03-state-g03-c3.zip!annotations.xml",
-      "sha256": "1c0efc804d38ceddb232fa594c8f36b111883f2208c37cc496c1195439d98fc4",
+      "sha256": "c4d733b5f4c8f27de0472f43e6dff34dd31e8460c1248d8c9b07b04268ad6326",
       "kind": "video",
-      "task_id": 38,
+      "task_id": 82,
       "job_id": null,
       "task_name": "day21-g03-state-g03-c3",
       "frames": [

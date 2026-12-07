@@ -1,6 +1,6 @@
 {
-  "reference": "work/after",
-  "prediction": "work/overlap",
+  "reference": "submission/normalized",
+  "prediction": "work/submission_audit_20261208/overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
@@ -240,7 +240,7 @@
     "coord_errors": 5,
     "point_errors": 5,
     "point_error_rate": 0.03333333333333333,
-    "nme": 0.007535038317256606,
+    "nme": 0.007535038317256607,
     "nme_n": 150,
     "status_confusion": {
       "visible->visible": 150

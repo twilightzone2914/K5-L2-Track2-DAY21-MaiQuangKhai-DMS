@@ -1,55 +1,55 @@
 layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
-A,A1,g03-c1,,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A2,g03-c1,,pass,,"188-193 nhắm một mắt bên trái ảnh, khớp eye_left=closed",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A3,g03-c1,,pass,,Clip không có vật che,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A4,g03-c1,,pass,,"clips.csv ghi modality=synthetic_rgb, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A5,g03-c1,,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A6,g03-c1,,pass,,"3 ảnh không bị che, mọi điểm visible",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A7,g03-c1,,pass,,Điểm nằm đúng chỗ ở 3 ảnh,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A8,g03-c1,,pass,,"role=driver, driver_id=drv-g03, một track; clips.csv có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B1,g03-c1,,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B2,g03-c1,,pass,,"events.csv: eyes_closed 18-33 (16 frame, confirmed); eyes_closed 466-479 (14 frame, pending)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B3,g03-c1,,pass,,So pixel giữa các frame liền nhau: hình thay đổi trong vòng 2 frame quanh mốc 18/34 và 466,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B4,g03-c1,,pass,,71-85 nhắm 15 frame (<16) và 126-154 ngáp 29 frame (<30): không đủ ngưỡng event,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-B,B5,g03-c1,,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B6,g03-c1,,fail,,"Bản before: frame 188-193 eye=unknown nhưng eyes_closed_event=false, chờ sửa ở bản after",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B7,g03-c1,,pass,,"events.csv sinh từ ZIP before đã làm sạch, guideline dms-lab-v1.1",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A6,g03-c1r,,fail,,Điểm occluded thiếu visibility_reason: g03-c1r_lapa_8604096936_0 mattrai điểm 14; g03-c1r_lapa_8604096936_0 longmaytrai điểm 0; g03-c1r_lapa_8604096936_0 longmaytrai điểm 1; chờ sửa ở bản after,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-A,A7,g03-c1r,,pass,,"Mặt nghiêng, điểm vẫn bám đúng",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A8,g03-c1r,,pass,,"Box face chứa tâm mặt (740,800) trong README gói; có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-A,A1,g03-c2,,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A2,g03-c2,,pass,,"350-351/357-358 half, 352-356 closed, khớp hình",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A3,g03-c2,,pass,,"53-63 mặt bị che hoàn toàn, ghi occluded/unknown",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A4,g03-c2,,pass,,"clips.csv ghi modality=simulated_gray, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A5,g03-c2,,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A6,g03-c2,,pass,,"3 ảnh không bị che, mọi điểm visible",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A7,g03-c2,,pass,,Điểm nằm đúng chỗ ở 3 ảnh,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A8,g03-c2,,pass,,"role=driver, driver_id=drv-g03, một track; clips.csv có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B1,g03-c2,,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B2,g03-c2,,pass,,"events.csv: phone 99-128 (30 frame, confirmed)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B3,g03-c2,,pass,,So pixel giữa các frame liền nhau: hình thay đổi trong vòng 2 frame quanh mốc 99/129,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B4,g03-c2,,pass,,"Khoảng 12-28 cầm điện thoại nhưng mắt nhìn đường, không tính event; 99-128 cúi nhìn điện thoại",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-B,B5,g03-c2,,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B6,g03-c2,,pass,,Frame 53-63 occluded/unknown: cả 3 event=unknown; không nối event qua đoạn này,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B7,g03-c2,,pass,,"events.csv sinh từ ZIP after đã làm sạch, guideline dms-lab-v1.1",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A6,g03-c2r,,pass,VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5;VISIBILITY_MIN-fe096a16bc;VISIBILITY_MIN-85b6d69986,"Đủ 7 cụm/50 ID, cùng group; theo review của Huy, 4 cụm mắt và lông mày sau kính râm chuyển sang outside ở bản after, hết 4 flag VISIBILITY_MIN",Minh,2026-12-08T00:21:49+07:00,1cd8a9d3deb2
-A,A7,g03-c2r,,pass,,"Mũi, môi đúng chỗ; mắt và lông mày là outside ở bản after nên không xét vị trí",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A8,g03-c2r,,pass,,"Box face chứa tâm mặt (370,442) trong README gói; có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-A,A1,g03-c3,,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A2,g03-c3,,pass,,"125-139 và 472-479 closed, khớp hình",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A3,g03-c3,,pass,,"Tay, kính đen, khẩu trang đều ghi occluded; 21-29 chỉ mờ, mắt vẫn thấy mở",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A4,g03-c3,,pass,,"clips.csv ghi modality=synthetic_rgb, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A5,g03-c3,,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A6,g03-c3,,fail,,Điểm occluded thiếu visibility_reason: g03-c3_f00178 moingoai điểm 30; g03-c3_f00233 songmui điểm 10; g03-c3_f00319 songmui điểm 10; g03-c3_f00319 songmui điểm 13; chờ sửa ở bản after,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-A,A7,g03-c3,,pass,,"Điểm bị che để outside, điểm còn lại đúng chỗ",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A8,g03-c3,,pass,,"role=driver, driver_id=drv-g03, một track; clips.csv có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B1,g03-c3,,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B2,g03-c3,,pass,,"events.csv: yawn 55-84 (30 frame, confirmed); eyes_closed 472-479 (8 frame, pending)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B3,g03-c3,,pass,,So pixel giữa các frame liền nhau: hình thay đổi trong vòng 2 frame quanh mốc 55/85 và 472,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
-B,B4,g03-c3,,pass,,"Ngáp 55-84; 125-139 nhắm 15 frame (<16), không đủ ngưỡng event",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-B,B5,g03-c3,,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-B,B6,g03-c3,,pass,,Đoạn bị che ghi unknown; 472-479 để pending,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-B,B7,g03-c3,,pass,,"events.csv sinh từ ZIP before đã làm sạch, guideline dms-lab-v1.1",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A6,g03-c3r,,pass,,"Mặt không bị che, mọi điểm visible",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A7,g03-c3r,,fail,,"Bản before: điểm 0 rơi xuống thái dương, điểm 1-4 hơi cao so với lông mày; chờ sửa ở bản after",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
-A,A8,g03-c3r,,pass,,"Box face chứa tâm mặt (296,393) trong README gói; có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+A,A1,g03-c1,after:g03-c1,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A2,g03-c1,after:g03-c1,pass,,"188-193 nhắm một mắt bên trái ảnh, khớp eye_left=closed",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A3,g03-c1,after:g03-c1,pass,,Clip không có vật che,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A4,g03-c1,after:g03-c1,pass,,"clips.csv ghi modality=synthetic_rgb, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A5,g03-c1,after:g03-c1,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A6,g03-c1,after:g03-c1,pass,,"3 ảnh không bị che, mọi điểm visible",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A7,g03-c1,after:g03-c1,pass,,Điểm nằm đúng chỗ ở 3 ảnh,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A8,g03-c1,after:g03-c1,pass,,"role=driver, driver_id=drv-g03, một track; clips.csv có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+B,B1,g03-c1,after:g03-c1,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B2,g03-c1,after:g03-c1,pass,,"events.csv: eyes_closed 18-33 (16 frame, confirmed); eyes_closed 466-479 (14 frame, pending)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B3,g03-c1,after:g03-c1,pass,,So pixel giữa các frame liền nhau: hình thay đổi trong vòng 2 frame quanh mốc 18/34 và 466,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+B,B4,g03-c1,after:g03-c1,pass,,71-85 nhắm 15 frame (<16) và 126-154 ngáp 29 frame (<30): không đủ ngưỡng event,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+B,B5,g03-c1,after:g03-c1,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B6,g03-c1,after:188-193,pass,,"Đã sửa và kiểm tra từ ZIP after: frame 188–193 có eye=unknown, eyes_closed_event=unknown, review_reason=asymmetric, can_review=true. Event 466–479 giữ pending đúng ca chạm cuối clip.",Nguyễn Gia Huy,2026-12-08,1cd8a9d3deb2
+B,B7,g03-c1,after:g03-c1,pass,,"Đã đối chiếu events.csv và states.csv sinh từ đúng ZIP after đã làm sạch; guideline dms-lab-v1.1, đủ 480 frame của clip. Event và biên được giữ nhất quán qua normalize/check.",Nguyễn Gia Huy,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c1r,after:g03-c1r,pass,,"Đã sửa trên CVAT và kiểm tra từ ZIP after mới: cụm longmaytrai và mattrai có visibility_reason=pose cho các điểm bị khuất do góc mặt. Đủ 7 cụm, 50 ID, cùng group; không còn điểm occluded thiếu lý do. Tọa độ và trạng thái điểm giữ nguyên.",Nguyễn Gia Huy,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c1r,after:g03-c1r,pass,,"Mặt nghiêng, điểm vẫn bám đúng",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A8,g03-c1r,after:g03-c1r,pass,,"Box face chứa tâm mặt (740,800) trong README gói; có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+A,A1,g03-c2,after:g03-c2,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A2,g03-c2,after:g03-c2,pass,,"350-351/357-358 half, 352-356 closed, khớp hình",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A3,g03-c2,after:g03-c2,pass,,"53-63 mặt bị che hoàn toàn, ghi occluded/unknown",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A4,g03-c2,after:g03-c2,pass,,"clips.csv ghi modality=simulated_gray, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A5,g03-c2,after:g03-c2,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A6,g03-c2,after:g03-c2,pass,,"3 ảnh không bị che, mọi điểm visible",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A7,g03-c2,after:g03-c2,pass,,Điểm nằm đúng chỗ ở 3 ảnh,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A8,g03-c2,after:g03-c2,pass,,"role=driver, driver_id=drv-g03, một track; clips.csv có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+B,B1,g03-c2,after:g03-c2,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B2,g03-c2,after:g03-c2,pass,,"events.csv: phone 99-128 (30 frame, confirmed)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B3,g03-c2,after:g03-c2,pass,,So pixel giữa các frame liền nhau: hình thay đổi trong vòng 2 frame quanh mốc 99/129,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+B,B4,g03-c2,after:g03-c2,pass,,"Khoảng 12-28 cầm điện thoại nhưng mắt nhìn đường, không tính event; 99-128 cúi nhìn điện thoại",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+B,B5,g03-c2,after:g03-c2,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B6,g03-c2,after:g03-c2,pass,,Frame 53-63 occluded/unknown: cả 3 event=unknown; không nối event qua đoạn này,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+B,B7,g03-c2,after:g03-c2,pass,,"Đã đối chiếu events.csv và states.csv sinh từ đúng ZIP after đã làm sạch; guideline dms-lab-v1.1, đủ 480 frame của clip. Event và biên được giữ nhất quán qua normalize/check.",Nguyễn Gia Huy,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c2r,after:g03-c2r,pass,VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5;VISIBILITY_MIN-fe096a16bc;VISIBILITY_MIN-85b6d69986,"Đủ 7 cụm/50 ID, cùng group; theo review của Huy, 4 cụm mắt và lông mày sau kính râm chuyển sang outside ở bản after, hết 4 flag VISIBILITY_MIN",Minh,2026-12-08T00:21:49+07:00,1cd8a9d3deb2
+A,A7,g03-c2r,after:g03-c2r,pass,,"Mũi, môi đúng chỗ; mắt và lông mày là outside ở bản after nên không xét vị trí",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A8,g03-c2r,after:g03-c2r,pass,,"Box face chứa tâm mặt (370,442) trong README gói; có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+A,A1,g03-c3,after:g03-c3,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A2,g03-c3,after:g03-c3,pass,,"125-139 và 472-479 closed, khớp hình",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A3,g03-c3,after:g03-c3,pass,,"Tay, kính đen, khẩu trang đều ghi occluded; 21-29 chỉ mờ, mắt vẫn thấy mở",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A4,g03-c3,after:g03-c3,pass,,"clips.csv ghi modality=synthetic_rgb, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A5,g03-c3,after:g03-c3,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A6,g03-c3,after:g03-c3,pass,,Đã sửa và xuất lại từ CVAT: g03-c3_f00178/moingoai có lý do hand; g03-c3_f00233/songmui có lý do sunglasses; g03-c3_f00319/songmui có lý do mask. Đã kiểm tra đủ 50 ID/ảnh và cùng group; không còn điểm occluded thiếu lý do. Tọa độ và trạng thái điểm giữ nguyên.,Nguyễn Gia Huy,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c3,after:g03-c3,pass,,"Điểm bị che để outside, điểm còn lại đúng chỗ",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A8,g03-c3,after:g03-c3,pass,,"role=driver, driver_id=drv-g03, một track; clips.csv có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+B,B1,g03-c3,after:g03-c3,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B2,g03-c3,after:g03-c3,pass,,"events.csv: yawn 55-84 (30 frame, confirmed); eyes_closed 472-479 (8 frame, pending)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B3,g03-c3,after:g03-c3,pass,,So pixel giữa các frame liền nhau: hình thay đổi trong vòng 2 frame quanh mốc 55/85 và 472,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
+B,B4,g03-c3,after:g03-c3,pass,,"Ngáp 55-84; 125-139 nhắm 15 frame (<16), không đủ ngưỡng event",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+B,B5,g03-c3,after:g03-c3,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B6,g03-c3,after:g03-c3,pass,,Đoạn bị che ghi unknown; 472-479 để pending,Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+B,B7,g03-c3,after:g03-c3,pass,,"Đã đối chiếu events.csv và states.csv sinh từ đúng ZIP after đã làm sạch; guideline dms-lab-v1.1, đủ 480 frame của clip. Event và biên được giữ nhất quán qua normalize/check.",Nguyễn Gia Huy,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c3r,after:g03-c3r,pass,,"Mặt không bị che, mọi điểm visible",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A7,g03-c3r,after:g03-c3r,pass,,Đã rà soát và đồng thuận vị trí lông mày hiện tại theo xác nhận và quyết định của Nguyễn Gia Huy ngày 08/12/2026. Giữ tọa độ đã gán theo kết luận của người phụ trách.,Nguyễn Gia Huy,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c3r,after:g03-c3r,pass,,"Box face chứa tâm mặt (296,393) trong README gói; có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
