@@ -1,5 +1,5 @@
 {
-  "reference": "work/before",
+  "reference": "work/after",
   "prediction": "work/overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
@@ -78,22 +78,22 @@
         "n": 480,
         "excluded_ref_unknown": 0,
         "unknown_agreement": 0,
-        "agreement": 0.94375,
-        "macro_f1": 0.6666666666666666,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
         "per_class_f1": {
           "closed": 1.0,
-          "other_open": 0.0,
+          "talk": 1.0,
           "yawn": 1.0
         },
         "per_class_recall": {
           "closed": 1.0,
-          "other_open": 0.0,
+          "talk": 1.0,
           "yawn": 1.0
         },
-        "cohen_kappa": 0.7396701685314262,
+        "cohen_kappa": 1.0,
         "confusion": {
           "closed->closed": 424,
-          "other_open->talk": 27,
+          "talk->talk": 27,
           "yawn->yawn": 29
         }
       },
@@ -149,23 +149,22 @@
         }
       },
       "eyes_closed_event": {
-        "n": 480,
-        "excluded_ref_unknown": 0,
-        "unknown_agreement": 0,
-        "agreement": 0.9875,
-        "macro_f1": 0.9966442953020134,
+        "n": 474,
+        "excluded_ref_unknown": 6,
+        "unknown_agreement": 6,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
         "per_class_f1": {
-          "false": 0.9932885906040269,
+          "false": 1.0,
           "true": 1.0
         },
         "per_class_recall": {
-          "false": 0.9866666666666667,
+          "false": 1.0,
           "true": 1.0
         },
-        "cohen_kappa": 0.9030303030303034,
+        "cohen_kappa": 1.0,
         "confusion": {
           "false->false": 444,
-          "false->unknown": 6,
           "true->true": 30
         }
       },
@@ -188,8 +187,8 @@
       }
     },
     "frames": 480,
-    "frames_any_error": 81,
-    "frame_error_rate": 0.16875
+    "frames_any_error": 48,
+    "frame_error_rate": 0.1
   },
   "events": {
     "tp": 1,
