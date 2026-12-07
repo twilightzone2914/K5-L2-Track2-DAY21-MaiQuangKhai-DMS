@@ -32,8 +32,8 @@ B,B4,g03-c2,,pass,,"Khoảng 12-28 cầm điện thoại nhưng mắt nhìn đư
 B,B5,g03-c2,,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 B,B6,g03-c2,,pass,,Frame 53-63 occluded/unknown: cả 3 event=unknown; không nối event qua đoạn này,đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
 B,B7,g03-c2,,pass,,"events.csv sinh từ ZIP after đã làm sạch, guideline dms-lab-v1.1",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A6,g03-c2r,,pass,VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5;VISIBILITY_MIN-fe096a16bc;VISIBILITY_MIN-85b6d69986,"Đủ 7 cụm/50 ID, cùng group; 4 flag VISIBILITY_MIN đã xem: kính râm, giữ occluded",Minh,2026-12-07T23:51:58+07:00,1cd8a9d3deb2
-A,A7,g03-c2r,,pass,,"Mắt, lông mày sau kính ước lượng occluded; mũi, môi đúng chỗ",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
+A,A6,g03-c2r,,pass,VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5;VISIBILITY_MIN-fe096a16bc;VISIBILITY_MIN-85b6d69986,"Đủ 7 cụm/50 ID, cùng group; theo review của Huy, 4 cụm mắt và lông mày sau kính râm chuyển sang outside ở bản after, hết 4 flag VISIBILITY_MIN",Minh,2026-12-08T00:21:49+07:00,1cd8a9d3deb2
+A,A7,g03-c2r,,pass,,"Mũi, môi đúng chỗ; mắt và lông mày là outside ở bản after nên không xét vị trí",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
 A,A8,g03-c2r,,pass,,"Box face chứa tâm mặt (370,442) trong README gói; có license_id và permission_ref",đo tự động trên máy,2026-12-07T23:56:42+07:00,1cd8a9d3deb2
 A,A1,g03-c3,,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A2,g03-c3,,pass,,"125-139 và 472-479 closed, khớp hình",Minh,2026-12-08T00:16:02+07:00,1cd8a9d3deb2
