@@ -1,55 +1,55 @@
 layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
-A,A1,g03-c1,,,,,,,1cd8a9d3deb2
+A,A1,g03-c1,,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A2,g03-c1,,,,,,,1cd8a9d3deb2
 A,A3,g03-c1,,,,,,,1cd8a9d3deb2
-A,A4,g03-c1,,,,,,,1cd8a9d3deb2
-A,A5,g03-c1,,,,,,,1cd8a9d3deb2
+A,A4,g03-c1,,pass,,"clips.csv ghi modality=synthetic_rgb, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A5,g03-c1,,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A6,g03-c1,,,,,,,1cd8a9d3deb2
 A,A7,g03-c1,,,,,,,1cd8a9d3deb2
 A,A8,g03-c1,,,,,,,1cd8a9d3deb2
-B,B1,g03-c1,,,,,,,1cd8a9d3deb2
-B,B2,g03-c1,,,,,,,1cd8a9d3deb2
+B,B1,g03-c1,,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B2,g03-c1,,pass,,"events.csv: eyes_closed 18-33 (16 frame, confirmed); eyes_closed 466-479 (14 frame, pending)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 B,B3,g03-c1,,,,,,,1cd8a9d3deb2
 B,B4,g03-c1,,,,,,,1cd8a9d3deb2
-B,B5,g03-c1,,,,,,,1cd8a9d3deb2
+B,B5,g03-c1,,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 B,B6,g03-c1,,,,,,,1cd8a9d3deb2
-B,B7,g03-c1,,,,,,,1cd8a9d3deb2
+B,B7,g03-c1,,pass,,"events.csv sinh từ ZIP before đã làm sạch, guideline dms-lab-v1.1",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A6,g03-c1r,,,,,,,1cd8a9d3deb2
 A,A7,g03-c1r,,,,,,,1cd8a9d3deb2
 A,A8,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A1,g03-c2,,,,,,,1cd8a9d3deb2
+A,A1,g03-c2,,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A2,g03-c2,,,,,,,1cd8a9d3deb2
 A,A3,g03-c2,,,,,,,1cd8a9d3deb2
-A,A4,g03-c2,,,,,,,1cd8a9d3deb2
-A,A5,g03-c2,,,,,,,1cd8a9d3deb2
+A,A4,g03-c2,,pass,,"clips.csv ghi modality=simulated_gray, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A5,g03-c2,,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A6,g03-c2,,,,,,,1cd8a9d3deb2
 A,A7,g03-c2,,,,,,,1cd8a9d3deb2
 A,A8,g03-c2,,,,,,,1cd8a9d3deb2
-B,B1,g03-c2,,,,,,,1cd8a9d3deb2
-B,B2,g03-c2,,,,,,,1cd8a9d3deb2
+B,B1,g03-c2,,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B2,g03-c2,,pass,,"events.csv: phone 99-128 (30 frame, confirmed)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 B,B3,g03-c2,,,,,,,1cd8a9d3deb2
 B,B4,g03-c2,,,,,,,1cd8a9d3deb2
-B,B5,g03-c2,,,,,,,1cd8a9d3deb2
+B,B5,g03-c2,,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 B,B6,g03-c2,,,,,,,1cd8a9d3deb2
-B,B7,g03-c2,,,,,,,1cd8a9d3deb2
-A,A6,g03-c2r,,,,,,,1cd8a9d3deb2
+B,B7,g03-c2,,pass,,"events.csv sinh từ ZIP before đã làm sạch, guideline dms-lab-v1.1",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A6,g03-c2r,,pass,VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5;VISIBILITY_MIN-fe096a16bc;VISIBILITY_MIN-85b6d69986,"Đủ 7 cụm/50 ID, cùng group; 4 flag VISIBILITY_MIN đã xem: kính râm, giữ occluded",Minh,2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A7,g03-c2r,,,,,,,1cd8a9d3deb2
 A,A8,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A1,g03-c3,,,,,,,1cd8a9d3deb2
+A,A1,g03-c3,,pass,,"normalize/check: 480/480 frame, 0 flag SCHEMA_ENUM, EYE_AGGREGATE_MISMATCH",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A2,g03-c3,,,,,,,1cd8a9d3deb2
 A,A3,g03-c3,,,,,,,1cd8a9d3deb2
-A,A4,g03-c3,,,,,,,1cd8a9d3deb2
-A,A5,g03-c3,,,,,,,1cd8a9d3deb2
+A,A4,g03-c3,,pass,,"clips.csv ghi modality=synthetic_rgb, không gọi là NIR",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+A,A5,g03-c3,,pass,,check: 0 flag UNKNOWN_NO_REASON; can_review khớp review_reason ở 480/480 frame,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A6,g03-c3,,,,,,,1cd8a9d3deb2
 A,A7,g03-c3,,,,,,,1cd8a9d3deb2
 A,A8,g03-c3,,,,,,,1cd8a9d3deb2
-B,B1,g03-c3,,,,,,,1cd8a9d3deb2
-B,B2,g03-c3,,,,,,,1cd8a9d3deb2
+B,B1,g03-c3,,pass,,check: 0 flag EVENT_RANGE,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
+B,B2,g03-c3,,pass,,"events.csv: yawn 55-84 (30 frame, confirmed); eyes_closed 472-479 (8 frame, pending)",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 B,B3,g03-c3,,,,,,,1cd8a9d3deb2
 B,B4,g03-c3,,,,,,,1cd8a9d3deb2
-B,B5,g03-c3,,,,,,,1cd8a9d3deb2
+B,B5,g03-c3,,pass,,check: 0 flag EVENT_OVERLAP,dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 B,B6,g03-c3,,,,,,,1cd8a9d3deb2
-B,B7,g03-c3,,,,,,,1cd8a9d3deb2
+B,B7,g03-c3,,pass,,"events.csv sinh từ ZIP before đã làm sạch, guideline dms-lab-v1.1",dms_lab check (tự động),2026-12-07T23:51:58+07:00,1cd8a9d3deb2
 A,A6,g03-c3r,,,,,,,1cd8a9d3deb2
 A,A7,g03-c3r,,,,,,,1cd8a9d3deb2
 A,A8,g03-c3r,,,,,,,1cd8a9d3deb2
