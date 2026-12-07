@@ -15,10 +15,6 @@
 | **Đoàn Quang Minh** | Clip **`g03-c2`** (`distraction`, `simulated_gray`) + 4 ảnh landmark (`3` tổng hợp + ảnh thật `g03-c2r_lapa_11895262983_1.jpg`, tâm mặt `(370, 442)`, rộng ~286 px). | `python -m dms_lab create-tasks --clips c2 --apply` | **Cross-Reviewer & Phiếu QC:** Review chéo các flag của clip `c1` (để Nguyễn Gia Huy không tự duyệt mình), bổ sung dòng review vào `qc/review_log.csv`, và điền chi tiết phiếu `qc/qc_form.csv` (mục A1–A8, B1–B7 cho từng clip). |
 | **Nguyễn Quốc Khánh** | Clip **`g03-c3`** (`occlusion`, `synthetic_rgb`) + 4 ảnh landmark (`3` tổng hợp + ảnh thật `g03-c3r_lapa_6590115311_3.jpg`, tâm mặt `(296, 393)`, rộng ~247 px). | `python -m dms_lab create-tasks --clips c3 --apply` | **Report & Tài liệu nộp:** Viết `submission/report.md` (1–2 trang: ca khó, số liệu trước/sau theo tầng, cách phân xử, phân tích hạn chế), viết `submission/README.md` (lệnh tái lập, phiên bản CVAT/`dms_lab`/guideline, bảng đóng góp 4 thành viên), và kiểm chéo thư mục `submission/` trước khi gắn tag. |
 
-> **Vì sao phần việc của Mai Quang Khải nhẹ và nhanh nhất:**
-> 1. Bản `-r2` chỉ gồm **3 ảnh landmark tổng hợp** (không phải gán ảnh người thật LaPa vốn khó và tốn thời gian nhất) và **chỉ gán 1 lượt duy nhất** (không phải mở CVAT sửa vòng 2 `after`).
-> 2. Môi trường `.venv`, gói `g03` và `dms_lab` đã được cài sẵn trên máy của Mai Quang Khải, nên phần Data Engineer & đóng gói chỉ tốn ~15–20 phút chạy lệnh CLI tự động.
-
 ---
 
 ## 2. Quy trình & Mốc phối hợp (3 giờ)
