@@ -1,27 +1,26 @@
 {
   "before": {
-    "decision": "Release",
+    "decision": "Rework (partial)",
     "reasons": [
-      "every layer <= 5%, no unresolved critical/systemic issue, review complete"
+      "error rate in (5%, 10%] for ['A_landmark_points']"
     ],
     "rates": {
       "A_state_frames": {
         "n": 1440,
-        "confirmed_errors": 0,
-        "rate": 0.0
+        "confirmed_errors": 38,
+        "rate": 0.02638888888888889
       },
       "A_landmark_points": {
         "n": 600,
-        "confirmed_errors": 26,
-        "rate": 0.043333333333333335
+        "confirmed_errors": 33,
+        "rate": 0.055
       },
       "B_events": {
         "n": 5,
         "confirmed_errors": 0,
         "rate": 0.0
       }
-    },
-    "caveat": "Decision on the checked sample only; not a product/Euro NCAP claim."
+    }
   },
   "after": {
     "decision": "Release",
